@@ -89,3 +89,17 @@ Type script juga bisa menggunakan custom template banner dengan mengisi template
 ```
 
 Sama seperti pada penggunaan fungsi single dengan template, fungsi ini juga akan mengganti teks `#link` dan lainnya dengan properti banner.
+
+## Preview Ads
+
+Ada mungkin kebutuhan dimana Anda ingin melihat bagaimana suatu banner terlihat, untuk tujuan ini, Anda bisa menambahkan attribute `data-example` dengan jumlah test banner akan di loop, `data-size` dengan ukuran banner. Lihat contoh di bawah cara penggunaannya:
+
+```php
+// dengan tag script
+<script data-placement="placement" type="application/friend" data-example="2" data-size="250x50"></script>
+
+// dengan fungsi single
+<?= $this->banner->single('placement', null, 2, '250x50'); ?>
+```
+
+Dan untuk menampilkannya dari front-end, tambahkan `?friend=1` di URL. Dengan begitu, semua banner akan ditampilkan dengan data dummy.
