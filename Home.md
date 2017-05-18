@@ -12,7 +12,8 @@ Sampai rilis terakhir, modul ini mendukung 4 tipe banner, yaitu:
 Modul `banner` membutuhkan jQuery terinstal di front-end agar bisa berjalan. Pastikan tambahkan script jQuery pada front-end:
 
 ```html
-<script src="http://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
+<script src="http://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js">
+</script>
 ```
 
 Jika menggunakan ads dari Facebook Audience Network, pastikan juga menambahkan facebook js api versi ads disertai facebook app id.
