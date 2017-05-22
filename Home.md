@@ -6,6 +6,7 @@ Sampai rilis terakhir, modul ini mendukung 4 tipe banner, yaitu:
 2. Script. HTML standar.
 3. Google Ads. Standar iklan google ads.
 4. Facebook Audience Network. Standar iklan facebook.
+5. iFrame. Standar iframe dengan optional `timer`.
 
 ## Instalasi
 
