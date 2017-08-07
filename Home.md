@@ -5,8 +5,7 @@ Sampai rilis terakhir, modul ini mendukung 4 tipe banner, yaitu:
 1. Banner. Link dan gambar disediakan secara manual.
 2. Script. HTML standar.
 3. Google Ads. Standar iklan google ads.
-4. Facebook Audience Network. Standar iklan facebook.
-5. iFrame. Standar iframe dengan optional `timer`.
+4. iFrame. Standar iframe dengan optional `timer`.
 
 ## Instalasi
 
@@ -15,12 +14,6 @@ Modul `banner` membutuhkan jQuery terinstal di front-end agar bisa berjalan. Pas
 ```html
 <script src="http://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js">
 </script>
-```
-
-Jika menggunakan ads dari Facebook Audience Network, pastikan juga menambahkan facebook js api versi ads disertai facebook app id.
-
-```html
-<script>(function(d,s,id){var js,fjs=d.getElementsByTagName(s)[0];if(d.getElementById(id)) return;js=d.createElement(s);js.id=id;js.src="//connect.facebook.net/en_US/sdk/xfbml.ad.js#xfbml=1&version=v2.5&appId=FACEBOOK_APP_ID";fjs.parentNode.insertBefore(js,fjs);}(document,'script','facebook-jssdk'));</script>
 ```
 
 Selanjutnya tambahkan script `js/friend.js` yang adalah script bawaan miliki modul ini.
