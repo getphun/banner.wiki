@@ -71,6 +71,8 @@ Banner juga bisa ditempatkan dengan menulis standar tag `script` seperti berikut
 
 Dengan tag script dan attribute `data-placement` diisi dengan nama placement banner, dan attribute `type` dengan nilai `application/friend`.
 
+Metode `script` juga menerima attribute `data-callback` yang akan dipanggil ketika ads pada placement ini ada.
+
 ### Script Dengan Template
 
 Type script juga bisa menggunakan custom template banner dengan mengisi template banner tersebut didalam tag script seperti berikut:
@@ -84,6 +86,23 @@ Type script juga bisa menggunakan custom template banner dengan mengisi template
 ```
 
 Sama seperti pada penggunaan fungsi single dengan template, fungsi ini juga akan mengganti teks `#link` dan lainnya dengan properti banner.
+
+Metode ini juga meneripa placeholder `#template` yang akan menggantinya menjadi default template banner:
+
+```html
+<script data-placement="placement" type="application/friend">
+    <div class="ads-place">
+        <div class="ads-place-header">
+            <a href="#close" onclick="removeAds()">x</a>
+        </div>
+        <div class="ads-place-content">
+            #template
+        </div>
+    </div>
+</script>
+```
+
+Dengan contoh seperti di atas, placeholder `#template` akan diganti dengan template ads yang paling sesuai dengan type banner.
 
 ## Preview Ads
 
