@@ -19,7 +19,7 @@ Modul `banner` membutuhkan jQuery terinstal di front-end agar bisa berjalan. Pas
 Selanjutnya tambahkan script `js/friend.js` yang adalah script bawaan miliki modul ini.
 
 ```php
-<script src="<?= $this->asset('js/friend.js'); ?>"></script>
+<script async src="<?= $this->asset('js/friend.js'); ?>"></script>
 ```
 
 Pada bagian di mana akan dipasang ads, panggil script di bawah dengan parameter `placement` banner:
