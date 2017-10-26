@@ -117,3 +117,15 @@ Ada mungkin kebutuhan dimana Anda ingin melihat bagaimana suatu banner terlihat,
 ```
 
 Dan untuk menampilkannya dari front-end, tambahkan `?friend=1` di URL. Dengan begitu, semua banner akan ditampilkan dengan data dummy.
+
+## Callback
+
+Jika ingin memanggil suatu fungsi javascript ketika banner ada dan selesai ditempatkan, maka tambahan atribut `data-callback` pada tag script, atau parameter kelima pada fungsi single.
+
+```php
+// dengan tag script
+<script data-placement="placement" type="application/friend" data-callback="friendInit"></script>
+
+// dengan fungsi single
+<?= $this->banner->single('placement', null, null, null, 'friendInit'); ?>
+```
